@@ -1,7 +1,7 @@
 import axios from "axios"
 
 const api= axios.create({
-    baseURL:"http://localhost:8081/api"
+    baseURL:"https://taskflow-backend-production-683c.up.railway.app/api"
 })
 api.interceptors.request.use((config)=>{
     const token = localStorage.getItem("token")
